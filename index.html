@@ -1,18 +1,28 @@
+<!--
+  HTML shell template for Server-Side Rendering (SSR).
+  Layer: View (HTML Template)
+-->
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Placeholder replaced on the server with the product name or "Not Found" -->
     <title><!--ssr-title--></title>
 </head>
 
 <body>
+    <!-- Placeholder replaced on the server with the rendered React HTML from entry-server.jsx -->
     <div id="root"><!--ssr-outlet--></div>
 
+    <!--
+      Placeholder replaced on the server with a full <script>window.__INITIAL_DATA__ = ...;</script> tag.
+      Kept outside a <script> tag here so editors do not flag an HTML comment as invalid JavaScript.
+    -->
     <!--initial-data-->
 
-    <!-- Client-side React (Hydration) load කරනවා -->
+    <!-- Loads the client-side React bundle to hydrate the server-rendered HTML -->
     <script type="module" src="/src/entry-client.jsx"></script>
 </body>
 

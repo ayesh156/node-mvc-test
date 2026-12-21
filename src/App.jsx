@@ -1,5 +1,10 @@
+// Main React UI component rendered both on the server (SSR) and hydrated on the client.
+// Layer: View (React Component)
+
 import React, { useState } from "react";
 
+// Displays product details, an interactive "Interested" counter, and navigation links between packages.
+// Receives `{ product }` (product object or null) as props and returns JSX for the page UI.
 export default function App({ product }) {
   const [likes, setLikes] = useState(0);
 
